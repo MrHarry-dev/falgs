@@ -1,0 +1,15 @@
+.main{
+    height: 200px;
+    width: 200px;
+    
+    background-color: #006951;
+}
+.a{
+    height: 100px;
+    width: 100px;
+     background-color: #BE202A;
+    border-radius: 100px;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+}

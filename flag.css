@@ -1,0 +1,24 @@
+.main {
+    border: 50px;
+    height: 100px;
+    width: 200px;
+    
+
+}
+
+.a {
+    height: 50px; ;
+    width:200px;
+    background-color:#D72427;
+}
+.b{
+    height: 50px;
+    width:200px;
+ background-color:#FFFFFF;
+
+}
+.c{
+    height: 50px;
+    width :200px;
+   background-color:#D72427;
+}
